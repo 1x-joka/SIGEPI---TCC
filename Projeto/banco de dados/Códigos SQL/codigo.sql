@@ -41,7 +41,7 @@ create table tb_setor (
 
 create table tb_categoria (
     id_categoria int primary key auto_increment,
-    nm_categoria varchar(45) not null
+    nm_categoria varchar(60) not null
 );
 
 create table tb_epi (
@@ -169,7 +169,8 @@ values
 ('Proteção dos membros superiores'),
 ('Proteção dos membros inferiores'),
 ('Proteção do tronco'),
-('Proteção contra quedas');
+('Proteção contra quedas com diferença de nível'),
+('Proteção do corpo inteiro');
 
 /* ==== CÓDIGO TRIGGER (atualizando estoque automaticamente após fazer uma entrega) ====
     -> Toda vez que um registro é inserido em tb_entrega, ela automaticamente desconta 1 unidade do estoque do EPI correto, da empresa correta, e seguindo FIFO — o lote com validade mais próxima sai primeiro
